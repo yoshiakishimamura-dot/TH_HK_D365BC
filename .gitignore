@@ -1,0 +1,5 @@
+﻿**/.alpackages/
+**/.alcache/
+**/.snapshots/
+**/rad.json
+*.app
