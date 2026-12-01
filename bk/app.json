@@ -1,0 +1,43 @@
+{
+  "id": "5a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+  "name": "ALKOSE_D365BC_THHK",
+  "publisher": "kose",
+  "version": "1.0.0.39",
+  "brief": "ALKOSE_D365BC_THHK",
+  "description": "D365BC_THHK",
+  "application": "27.0.0.0",
+  "runtime": "13.0",
+  "dependencies": [
+    {
+      "id": "437dbf0e-84ff-417a-965d-ed2bb9650972",
+      "publisher": "Microsoft",
+      "name": "Base Application",
+      "version": "27.3.0.0"
+    },
+    {
+      "id": "f3552374-a1f2-4356-848e-196002525837",
+      "publisher": "Microsoft",
+      "name": "Business Foundation",
+      "version": "27.3.0.0"
+      
+    },
+        {
+      "id": "64d6e446-9537-4801-a95d-79b5094e11c0",
+      "publisher": "FUJIFILM Pacific Business Consulting Corp.",
+      "name": "Kose (Thailand) Co.,Ltd.",
+      "version": "1.0.0.13"
+      
+    }
+  ],
+  "idRanges": [
+    {
+      "from": 90000,
+      "to": 99999 
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  }
+}

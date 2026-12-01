@@ -1,0 +1,48 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Microsoft cloud sandbox",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "THSandbox_STG",
+            "startupObjectId": 22,
+            "startupObjectType": "Page",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true
+        },
+        {
+            "name": "AL: Generated Download Symbols request",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "THSandbox_STG",
+            "tenant": "725fe9af-ea87-4a5e-95a6-a8b79bed1a18"
+        },
+        {
+            "name": "Thai sandbox_Dev",
+            "request": "attach",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "THSandbox_Dev",
+            "sessionId": 27892,
+            "breakOnNext": "WebClient",
+            "breakOnError": "ExcludeTry",
+            "tenant": "725fe9af-ea87-4a5e-95a6-a8b79bed1a18"
+        },
+        {
+            "name": "Thai sandbox_STG",
+            "request": "attach",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "THSandbox_STG",
+            "sessionId": 27892,
+            "breakOnNext": "WebClient",
+            "breakOnError": "ExcludeTry",
+            "tenant": "725fe9af-ea87-4a5e-95a6-a8b79bed1a18"
+        }
+    ]
+}
